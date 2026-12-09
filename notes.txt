@@ -1,0 +1,3 @@
+Hello Ajay
+Welcome to Python
+I am learning file operations
